@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Runtime state
+workspace/
+memory/
+logs/
+backups/
+candidates/
+*.log
+*.db
+*.sqlite*
+
+# User-local configuration / secrets
+.env
+.env.*
+!.env.example
+config/settings.local.json
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+*.zip
+
+# Large optional local AI/voice model payloads
+models/local/
+models/vosk-model-*/
+*.onnx
+*.gguf
+*.safetensors

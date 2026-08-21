@@ -1,0 +1,15 @@
+[Unit]
+Description=Turan AI ONE Control Room
+After=network-online.target
+
+[Service]
+Type=simple
+User=turan
+WorkingDirectory=/opt/turanai
+Environment=TURAN_HOME=/opt/turanai
+ExecStart=/opt/turanai/.venv/bin/python /opt/turanai/run.py
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

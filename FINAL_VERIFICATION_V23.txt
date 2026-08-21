@@ -1,0 +1,50 @@
+TURAN AI V23 WINDOWS INTELLIGENCE - VERIFICATION
+=================================================
+
+BUILD: TURAN-2.3-WINDOWS-INTELLIGENCE
+
+SOURCE TREE GATE
+----------------
+Python compile: PASS
+Panel JavaScript syntax: PASS
+Regression: PASS - 189/189 tests, 31 test modules
+Diagnostics: CORE RESULT: PASS
+Source diagnostics regression time: 38.15s
+
+PRECHECK ZIP EXTRACT GATE
+-------------------------
+Python compile: PASS
+Panel JavaScript syntax: PASS
+Regression: PASS - 189/189 tests, 31 test modules
+Diagnostics: CORE RESULT: PASS
+Extracted precheck diagnostics regression time: 37.54s
+Manifest integrity before final seal: PASS
+
+WINDOWS INTELLIGENCE GATES
+--------------------------
+- Per-task OS/session grounding: PASS
+- Real app/window candidate grounding: PASS
+- Dynamic target lock from app catalog: PASS
+- Read-only zero mouse/keyboard contract: PASS
+- Explicit-web-only gate: PASS
+- Model-invented web action stripping: PASS
+- Destructive-command automatic block: PASS
+- Generic installed-app open/type/verify planning: PASS
+- Multi-Brain role separation: PASS
+- Independent reviewer/evidence completion gate: PASS
+- Compact live-task API / no raw JSON polling payload: PASS
+- Second-task panel stability regression: PASS
+- Self-improvement test-before-promote gates: PASS
+
+PACKAGING
+---------
+No bundled .venv.
+No __pycache__, .pyc/.pyo, runtime log, memory, workspace, backup or candidate state.
+Turkish Vosk model remains bundled under models/.
+Installer creates a fresh target and runs core diagnostics before optional hardware packages.
+
+PHYSICAL WINDOWS NOTE
+---------------------
+Automated/package gates cannot physically reproduce the user's exact monitor,
+Windows focus rules, camera, microphone, mouse and keyboard hardware. Those are
+verified on the target Windows PC with menu [3] and real acceptance tasks.

@@ -1,0 +1,197 @@
+{
+  "version": "TURAN-2.3-WINDOWS-INTELLIGENCE",
+  "control_room": {
+    "host": "127.0.0.1",
+    "port": 8765,
+    "remote_enabled": false,
+    "token": ""
+  },
+  "models": {
+    "fast": "qwen3:4b",
+    "smart": "qwen3:8b",
+    "code": "qwen2.5-coder:7b",
+    "vision": "gemma3:4b",
+    "reviewer": "qwen3:4b"
+  },
+  "quality": {
+    "threshold": 90,
+    "reviewer_threshold": 85,
+    "max_steps": 80,
+    "max_reviewer_rounds": 3,
+    "repair_attempts": 3,
+    "visual_repair_attempts": 4,
+    "visual_repair_min_score": 75,
+    "builder_attempts": 2
+  },
+  "features": {
+    "browser": {
+      "enabled": true,
+      "downloads": false,
+      "max_bytes": 2000000,
+      "deep_research_sources": 8
+    },
+    "vision": {
+      "enabled": true,
+      "camera_enabled": false,
+      "camera_index": 0
+    },
+    "desktop_control": {
+      "enabled": true,
+      "allow_click": false,
+      "local_only": true,
+      "move_duration": 0.85,
+      "waypoint_pause": 0.3,
+      "observe_each_waypoint": true,
+      "analyze_each_waypoint": false,
+      "max_waypoints": 48
+    },
+    "voice": {
+      "enabled": false,
+      "wake_word": "hey turan",
+      "vosk_model": "models/vosk-model-small-tr-0.3"
+    },
+    "game": {
+      "enabled": false,
+      "allow_online": false,
+      "allowed_processes": [],
+      "tick_limit": 25
+    },
+    "system": {
+      "enabled": false,
+      "allowed_apps": {}
+    },
+    "virtualbox": {
+      "enabled": false
+    },
+    "package_manager": {
+      "enabled": false,
+      "allowlist": {
+        "virtualbox": "Oracle.VirtualBox",
+        "vscode": "Microsoft.VisualStudioCode",
+        "git": "Git.Git",
+        "python311": "Python.Python.3.11"
+      }
+    },
+    "self_improvement": {
+      "enabled": true,
+      "auto_apply": false,
+      "apply_on_explicit_command": true,
+      "max_attempts": 3,
+      "test_timeout": 180
+    },
+    "remote": {
+      "enabled": false
+    },
+    "desktop_operator": {
+      "enabled": true,
+      "local_only": true,
+      "allow_click": true,
+      "allow_keyboard": true,
+      "allow_app_launch": true,
+      "allow_visible_web": true,
+      "max_actions": 56,
+      "max_ui_steps": 18,
+      "post_action_wait": 0.25,
+      "visible_mode": true,
+      "mouse_duration": 1.1,
+      "visible_step_wait": 0.45,
+      "visible_result_clicks": 1,
+      "hover_before_click": 0.32,
+      "prefer_uia": true,
+      "require_click_verification": true,
+      "app_focus_timeout": 9.0,
+      "browser_load_wait": 2.0,
+      "universal_app_resolver": true,
+      "active_window_vision": true
+    },
+    "human_operator": {
+      "enabled": true,
+      "uia_first": true,
+      "vision_fallback": true,
+      "max_steps": 32,
+      "verify_wait": 0.45,
+      "local_first": true,
+      "perception_profile": "full_local",
+      "goal_lock": true,
+      "goal_verify_rounds": 4,
+      "rich_control_state": true,
+      "explicit_goal_authorizes_low_risk_ui_changes": true,
+      "profile": "full_visible_user_session",
+      "text_target_recovery": true,
+      "persistent_recovery": true,
+      "research_on_stall": true,
+      "research_sources": 5,
+      "max_seconds": 75,
+      "read_only_contract": true
+    },
+    "software_operator": {
+      "enabled": true,
+      "download_before_install": true,
+      "install_timeout": 1800,
+      "source": "winget",
+      "approval_required": true,
+      "visible_web_lookup": true
+    },
+    "system_doctor": {
+      "enabled": true,
+      "auto_low_risk_repairs": true
+    },
+    "v20": {
+      "enabled": true,
+      "guardian_enabled": true,
+      "guardian_stale_seconds": 120,
+      "skill_promote_after": 3,
+      "cpu_soft_limit": 92,
+      "ram_soft_limit": 92,
+      "evidence_reviewer": true,
+      "failure_memory": true,
+      "visual_memory": true,
+      "resource_guard": true
+    },
+    "windows_intelligence": {
+      "enabled": true,
+      "ground_every_task": true,
+      "target_lock": true,
+      "explicit_web_only": true,
+      "verify_mutations": true
+    }
+  },
+  "security": {
+    "workspace_only": true,
+    "network_enabled": true,
+    "approval_for_overwrite": true,
+    "approval_for_system": true,
+    "audit": true,
+    "desktop_operator_read_roots": [
+      "workspace",
+      "Desktop",
+      "Documents",
+      "Downloads",
+      "OneDrive/Desktop",
+      "OneDrive/Documents"
+    ],
+    "user_session_autonomy": true,
+    "approval_for_software_install": true,
+    "critical_admin_stays_user_controlled": true,
+    "block_unrestricted_shell": true,
+    "block_uac_bypass": true,
+    "block_security_disable": true,
+    "block_format_reset": true,
+    "block_credentials": true
+  },
+  "performance": {
+    "mode": "auto",
+    "fast_keep_alive": "30m",
+    "smart_keep_alive": "0",
+    "vision_keep_alive": "90s",
+    "code_keep_alive": "2m",
+    "num_ctx": 4096,
+    "observe_policy": "important",
+    "brain_override": "",
+    "auto_brain_switch": true,
+    "slow_threshold_seconds": 12.0,
+    "model_list_ttl_seconds": 5.0,
+    "strict_role_routing": true,
+    "reviewer_keep_alive": "5m"
+  }
+}

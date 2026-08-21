@@ -1,0 +1,116 @@
+{
+  "version": "TURAN-2.3-WINDOWS-INTELLIGENCE",
+  "control_room": {
+    "host": "127.0.0.1",
+    "port": 8765,
+    "remote_enabled": false,
+    "token": ""
+  },
+  "models": {
+    "fast": "qwen3:4b",
+    "smart": "qwen3:8b",
+    "code": "qwen2.5-coder:7b",
+    "vision": "gemma3:4b",
+    "reviewer": "qwen3:4b"
+  },
+  "quality": {
+    "threshold": 90,
+    "reviewer_threshold": 85,
+    "max_steps": 80,
+    "max_reviewer_rounds": 3
+  },
+  "features": {
+    "browser": {
+      "enabled": true,
+      "downloads": false,
+      "max_bytes": 2000000
+    },
+    "vision": {
+      "enabled": true,
+      "camera_enabled": false,
+      "camera_index": 0
+    },
+    "voice": {
+      "enabled": false,
+      "wake_word": "hey turan",
+      "vosk_model": "models/vosk-model-small-tr-0.3"
+    },
+    "game": {
+      "enabled": false,
+      "allow_online": false,
+      "allowed_processes": [],
+      "tick_limit": 25
+    },
+    "system": {
+      "enabled": false,
+      "allowed_apps": {}
+    },
+    "virtualbox": {
+      "enabled": false
+    },
+    "package_manager": {
+      "enabled": false,
+      "allowlist": {
+        "virtualbox": "Oracle.VirtualBox",
+        "vscode": "Microsoft.VisualStudioCode",
+        "git": "Git.Git",
+        "python311": "Python.Python.3.11"
+      }
+    },
+    "self_improvement": {
+      "enabled": true,
+      "auto_apply": false,
+      "apply_on_explicit_command": true,
+      "max_attempts": 3,
+      "test_timeout": 180
+    },
+    "remote": {
+      "enabled": false
+    },
+    "v20": {
+      "enabled": true,
+      "guardian_enabled": true,
+      "guardian_stale_seconds": 120,
+      "skill_promote_after": 3,
+      "cpu_soft_limit": 92,
+      "ram_soft_limit": 92,
+      "evidence_reviewer": true,
+      "failure_memory": true,
+      "visual_memory": true,
+      "resource_guard": true
+    },
+    "human_operator": {
+      "max_seconds": 75,
+      "read_only_contract": true
+    },
+    "windows_intelligence": {
+      "enabled": true,
+      "ground_every_task": true,
+      "target_lock": true,
+      "explicit_web_only": true,
+      "verify_mutations": true
+    }
+  },
+  "security": {
+    "workspace_only": true,
+    "network_enabled": true,
+    "approval_for_overwrite": true,
+    "approval_for_system": true,
+    "audit": true
+  },
+  "performance": {
+    "mode": "auto",
+    "fast_keep_alive": "30m",
+    "smart_keep_alive": "0",
+    "vision_keep_alive": "90s",
+    "code_keep_alive": "2m",
+    "num_ctx": 4096,
+    "observe_policy": "important",
+    "brain_override": "",
+    "auto_brain_switch": true,
+    "slow_threshold_seconds": 12.0,
+    "model_list_ttl_seconds": 5.0,
+    "strict_role_routing": true,
+    "reviewer_keep_alive": "5m"
+  }
+}
